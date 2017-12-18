@@ -3,7 +3,8 @@
 Proposals may only be submitted by the following:
 
 Individual graduate students, not through the institutions at which they are enrolled. This requires that, during the application process, each student registers as an institution and serves as his or her own Authorized Organizational Representative (AOR). Similarly, awards are made to the individuals.
-Who May Serve as PI:
+
+### Who May Serve as PI:
 
 Individual graduate students, not through the institutions at which they are enrolled. This requires that, during the application process, each student registers as an institution and serves as his or her own Authorized Organizational Representative (AOR). Similarly, awards are made to the individuals.
 
@@ -21,9 +22,3 @@ Previous EAPSI awardees may apply, but only to a different host location from th
 
 If the student is enrolled at the time of application (i.e., in November) and subsequently graduates before the EAPSI Program starts (i.e., before June of the following year), he or she is still eligible to apply and receive the award.
 
-Limit on Number of Proposals per Organization:
-
-Not applicable
-Limit on Number of Proposals per PI: 1
-
-One application per student per year.
