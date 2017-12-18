@@ -8,12 +8,12 @@ Individual graduate students, not through the institutions at which they are enr
 
 Individual graduate students, not through the institutions at which they are enrolled. This requires that, during the application process, each student registers as an institution and serves as his or her own Authorized Organizational Representative (AOR). Similarly, awards are made to the individuals.
 
-As of the deadline date for the application, applicants must
+As of the deadline date for the application, applicants must 
+* be U.S. citizens or permanent residents; 
+* be enrolled in a research-oriented Master's or Ph.D. degree program, and, if enrolled in a joint Bachelor/Master's program, have graduated from the undergraduate degree portion of the program; 
+* be enrolled at a U.S. institution located in the United States; and 
+* propose a research project in a field of science, engineering, or science education supported by the National Science Foundation (see Section II below for fields of study eligible for NSF support). 
 
-be U.S. citizens or permanent residents;
-be enrolled in a research-oriented Master's or Ph.D. degree program, and, if enrolled in a joint Bachelor/Master's program, have graduated from the undergraduate degree portion of the program;
-be enrolled at a U.S. institution located in the United States; and
-propose a research project in a field of science, engineering, or science education supported by the National Science Foundation (see Section II below for fields of study eligible for NSF support).
 Applications submitted by persons who do not meet all of the above criteria will not be entered into the competition and will be returned without review.
 
 Applicants are encouraged to consult with and have the support of their academic advisors prior to applying.
