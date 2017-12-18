@@ -8,21 +8,5 @@ An EAPSI award provides U.S. graduate students in science, engineering, and educ
 
 The NSF award includes participation in the Pre-Departure Orientation, summer stipend of $5,000, and roundtrip airplane ticket to the host location. EAPSI partner agencies pay in-country living expenses during the Summer Institutes.
 
-### Cognizant Program Officer(s):
-Please note that the following information is current at the time of publishing. See program website for any updates to the points of contact.
 
-Anne Emig, Program Officer, telephone: (703) 292-7241, email: eapsi@nsf.gov
 
-Elena Hillenburg, Program Specialist, telephone: (703) 292-2993, email: eapsi@nsf.gov
-
-Applicable Catalog of Federal Domestic Assistance (CFDA) Number(s):
-
-47.041 --- Engineering
-47.049 --- Mathematical and Physical Sciences
-47.050 --- Geosciences
-47.070 --- Computer and Information Science and Engineering
-47.074 --- Biological Sciences
-47.075 --- Social Behavioral and Economic Sciences
-47.076 --- Education and Human Resources
-47.079 --- Office of International Science and Engineering
-47.083 --- Office of Integrative Activities (OIA)
