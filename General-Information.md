@@ -1,4 +1,3 @@
-## General Information
 ### Program Title:
 East Asia and Pacific Summer Institutes for U.S. Graduate Students (EAPSI)
 
